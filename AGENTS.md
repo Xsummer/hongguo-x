@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 本仓库是 guoapp 的一个 JS 站源模块：`manifest.json` 与 `main.js`。清单字段、导出函数和宿主接口见 guoapp 仓库 `DEVELOPMENT.md` 的「站源模块」。
 

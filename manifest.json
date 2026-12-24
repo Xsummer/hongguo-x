@@ -1,12 +1,60 @@
 {
-  "id": "template",
-  "name": "模板",
-  "version": "1.0.0",
-  "description": "假数据示例模块，不访问网络",
+  "id": "hongguo",
+  "name": "红果短剧",
+  "version": "2.0.0",
+  "description": "短剧 · 漫剧 · AI 剧 · 听书（Web + App 混合源）",
   "runtime": "js",
   "api": 1,
   "adult": false,
-  "hosts": [],
-  "capabilities": ["search"],
-  "allowEmptyCatalog": true
+  "hosts": [
+    "hongguoduanju.com",
+    "www.hongguoduanju.com",
+    "api5-normal-sinfonlineb.fqnovel.com",
+    "api5-normal-sinfonlinea.fqnovel.com",
+    "reading.snssdk.com",
+    "api5-normal.fqnovel.com",
+    "log.snssdk.com",
+    "mssdk.zijieapi.com",
+    "vas-lf-x.snssdk.com",
+    "*.qznovelvod.com",
+    "*.fqnovelvod.com",
+    "*.douyinvod.com"
+  ],
+  "capabilities": [
+    "search",
+    "suggestions",
+    "recommendations",
+    "danmaku",
+    "devices",
+    "rankings",
+    "seasons",
+    "cover",
+    "metadata",
+    "catalogState"
+  ],
+  "aliases": ["hongguoduanju.com", "www.hongguoduanju.com"],
+  "baseUrl": "https://hongguoduanju.com",
+  "continuousFeed": true,
+  "rankings": [
+    {
+      "id": "hongguo-hot",
+      "name": "总热播榜",
+      "description": "红果观看、互动等综合热度；每日更新。"
+    },
+    {
+      "id": "hongguo-real",
+      "name": "真人剧榜",
+      "description": "红果真人剧热播榜；每日更新。"
+    },
+    {
+      "id": "hongguo-comic",
+      "name": "漫剧榜",
+      "description": "红果漫剧热播榜；每日更新。"
+    },
+    {
+      "id": "hongguo-ai",
+      "name": "AI剧榜",
+      "description": "红果 AI 剧热播榜；每日更新。"
+    }
+  ]
 }
